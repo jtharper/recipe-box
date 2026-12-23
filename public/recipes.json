@@ -1,0 +1,2550 @@
+[
+{
+"id": "boursin-chicken",
+"title": "Boursin Chicken",
+"cat": "Chicken",
+"source": "card",
+"img": "card-boursin-chicken.svg",
+"by": "",
+"yield": "",
+"time": "",
+"ingredients": [
+"Chicken breasts",
+"Shallots",
+"1/2 cup chicken broth",
+"1 pkg Boursin cheese",
+"Mushrooms",
+"3 garlic cloves",
+"Splash of white wine",
+"Spinach"
+],
+"steps": [
+"Cook the chicken in a pan, then remove it from the pan.",
+"Sauté the shallots with 1/2 cup chicken broth, then add the Boursin. Melt it all together and add the chicken back.",
+"In a separate pan, sauté the mushrooms, 3 garlic cloves, white wine and spinach. Toss on top of the chicken."
+],
+"links": [],
+"note": ""
+},
+{
+"id": "pork-barbeque",
+"title": "Pork Barbeque",
+"cat": "Beef & Pork",
+"source": "card",
+"img": "card-pork-barbeque.svg",
+"by": "",
+"yield": "Serves 8",
+"time": "",
+"ingredients": [
+"4-5 lb pork loin",
+"Sandwich buns or bread",
+"Sauce: 2 tbsp butter",
+"Sauce: 3 tbsp sugar",
+"Sauce: 1 tsp salt",
+"Sauce: 1 medium onion",
+"Sauce: 2 tbsp vinegar",
+"Sauce: 1 tbsp dry mustard",
+"Sauce: 1 cup tomato juice",
+"Sauce: 1/2 bottle (14 oz) catsup"
+],
+"steps": [
+"Bake the pork loin 2-3 hours at 350°F. Make sure it is not pink!",
+"Make the sauce: chop the onion. Melt the butter, add the onion and sauté until transparent.",
+"Add all the other sauce ingredients and bring to a boil.",
+"Add the meat, chopping or flaking as you go. Simmer covered for 1/2 hour on medium to low heat.",
+"Serve on buns or bread."
+],
+"links": [],
+"note": ""
+},
+{
+"id": "ginger-cookies",
+"title": "Ginger Cookies",
+"cat": "Desserts",
+"source": "card",
+"img": "card-ginger-cookies.svg",
+"by": "",
+"yield": "",
+"time": "",
+"ingredients": [
+"1 cup sugar",
+"3/4 cup butter, melted",
+"1 beaten egg",
+"2 tbsp molasses",
+"2 tsp baking soda",
+"1 tsp ginger",
+"1 tsp cinnamon",
+"2 cups flour",
+"Extra sugar for rolling"
+],
+"steps": [
+"Preheat oven to 375°F.",
+"Mix all ingredients together and blend well.",
+"Roll into balls, then roll the balls in sugar.",
+"Place on a cookie sheet and bake about 8 minutes."
+],
+"links": [],
+"note": ""
+},
+{
+"id": "pickled-okra",
+"title": "Pickled Okra",
+"cat": "Pickles",
+"yield": "",
+"time": "",
+"ingredients": [
+"Brine: 4 cups water",
+"Brine: 3 cups vinegar",
+"Brine: 1/2 cup salt",
+"Fresh okra",
+"Per jar: some dill",
+"Per jar: 2 cloves garlic",
+"Per jar: dried red pepper flakes"
+],
+"steps": [
+"Heat the brine (water, vinegar, salt) to a boil, then let it cool.",
+"Wash the okra and pat dry with a paper towel.",
+"Add some dill, 2 garlic cloves and red pepper flakes to each jar.",
+"Pack okra tightly around the inside of the jar stem-side down first, then stem-side up on top last.",
+"Pour in the cooled pickle brine."
+],
+"links": [],
+"note": "",
+"source": "notes"
+},
+{
+"id": "ditalini-and-kale-soup",
+"title": "Ditalini and Kale Soup",
+"cat": "Soups",
+"yield": "6 servings",
+"time": "45 min",
+"ingredients": [
+"1 tbsp olive oil",
+"1 lb Italian sausage, casings removed (mild or hot)",
+"1 yellow onion, diced",
+"2 carrots, peeled and diced",
+"2 celery stalks, diced",
+"4 garlic cloves, minced",
+"2 tbsp tomato paste",
+"1 tsp dried oregano",
+"2 sprigs fresh thyme",
+"1/2 tsp salt, plus more to taste",
+"1/2 tsp black pepper",
+"6 cups low-sodium chicken broth",
+"Small Parmesan rind",
+"1 cup uncooked ditalini pasta",
+"1 small bunch kale, stemmed and chopped (about 4 cups)",
+"Juice of 1/2 lemon"
+],
+"steps": [
+"Heat oil in a large pot over medium heat; brown the sausage 6-8 minutes and spoon off excess fat.",
+"Add onion, carrots and celery; cook about 5 minutes until softened.",
+"Stir in garlic, tomato paste, oregano, thyme, salt and pepper; cook 1-2 minutes until the paste darkens.",
+"Add broth and Parmesan rind, scrape up the browned bits, and bring to a boil.",
+"Stir in ditalini, reduce to a simmer and cook 8-10 minutes until al dente.",
+"Stir in kale and simmer 3-5 minutes until tender.",
+"Off the heat, add lemon juice and adjust seasoning. Top with grated Parmesan."
+],
+"links": [
+{
+"url": "https://www.realfoodwithsarah.com/italian-sausage-and-kale-soup-with-ditalini/#recipe",
+"kind": "web",
+"site": "realfoodwithsarah.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "banana-bread",
+"title": "Banana Bread",
+"cat": "Desserts",
+"yield": "1 loaf (6 servings)",
+"time": "About 1 hr 10 min",
+"ingredients": [
+"3 ripe bananas",
+"1/3 cup butter, melted",
+"1/2 cup sugar",
+"1 egg, beaten",
+"1 tsp vanilla extract",
+"1 tsp baking soda",
+"Pinch of salt",
+"1 1/2 cups all-purpose flour",
+"1/2 cup mini chocolate chips, plus more for the top"
+],
+"steps": [
+"Preheat oven to 350°F.",
+"Mash bananas until smooth, then stir in the melted butter.",
+"Add sugar, egg, vanilla, baking soda, salt and flour; stir until smooth.",
+"Fold in chocolate chips, pour into a greased loaf pan and top with more chips.",
+"Bake 50-60 minutes, until a toothpick comes out clean.",
+"Cool completely before slicing."
+],
+"links": [
+{
+"url": "https://tasty.co/recipe/one-bowl-chocolate-chip-banana-bread",
+"kind": "web",
+"site": "tasty.co"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "fried-okra",
+"title": "Fried Okra",
+"cat": "Sides",
+"yield": "6 servings",
+"time": "20 min",
+"ingredients": [
+"1 to 1 1/2 lbs okra, caps removed and sliced",
+"1 cup flour",
+"1/2 tsp salt",
+"1/4 tsp pepper",
+"1 egg",
+"1/4 cup milk",
+"Vegetable oil, about 1 inch deep"
+],
+"steps": [
+"Mix flour, salt and pepper in a pie plate or paper bag.",
+"Whisk the egg and milk together.",
+"Working in batches, dip okra in the egg mixture, then coat in the flour.",
+"Heat 1 inch of oil in a cast iron skillet or Dutch oven to about 375°F.",
+"Fry in a single layer until golden on the bottom, then flip a few at a time.",
+"Drain on paper towels and salt right away. Serve warm."
+],
+"links": [
+{
+"url": "https://spicysouthernkitchen.com/fried-okra/",
+"kind": "web",
+"site": "spicysouthernkitchen.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "pork-au-poivre",
+"title": "Pork Au Poivre",
+"cat": "Beef & Pork",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.allrecipes.com/pork-au-poivre-recipe-12245375",
+"kind": "web",
+"site": "allrecipes.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "creamy-garlic-and-herb-spaghetti",
+"title": "Creamy Garlic and Herb Spaghetti",
+"cat": "Pasta",
+"yield": "4 servings",
+"time": "30 min",
+"ingredients": [
+"1 lb ground beef",
+"1/2 cup diced yellow onion",
+"1/2 cup diced green bell pepper",
+"6-7 garlic cloves, minced",
+"1 tbsp Italian seasoning",
+"1 tbsp tomato paste",
+"24 oz marinara sauce",
+"8 oz spaghetti, broken in half",
+"2 cups beef broth",
+"1 pkg (2.65 oz) garlic & herb cheese (Boursin)",
+"Fresh parsley and Parmesan for serving"
+],
+"steps": [
+"Brown the beef, onion and bell pepper in a deep 12-inch skillet over medium heat.",
+"Add garlic and cook 1 minute; drain grease if you like.",
+"Stir in Italian seasoning, then push aside and toast the tomato paste 2-3 minutes.",
+"Stir in the marinara and lay the broken spaghetti on top.",
+"Pour the broth over so the noodles are submerged.",
+"Bring to a boil, cover and simmer 12-15 minutes, stirring occasionally.",
+"Stir in the garlic & herb cheese until creamy. Top with parsley and Parmesan."
+],
+"links": [
+{
+"url": "https://whatsmomcookin.com/creamy-garlic-and-herb-spaghetti/#recipe",
+"kind": "web",
+"site": "whatsmomcookin.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "sweet-thai-chili-cauliflower",
+"title": "Sweet Thai Chili Cauliflower",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.google.com/search?q=sweet+chili+cauliflower+crispy+sesame+scallions+recipe",
+"kind": "web",
+"site": "google.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "banana-pudding-cookies",
+"title": "Banana Pudding Cookies",
+"cat": "Desserts",
+"yield": "24 cookies",
+"time": "20 min",
+"ingredients": [
+"12 tbsp butter, softened",
+"3/4 cup light brown sugar",
+"1/4 cup white sugar",
+"1 box (3.4 oz) instant banana cream pudding mix (dry)",
+"2 large eggs",
+"1 tsp vanilla",
+"1 tsp baking soda",
+"2 1/4 cups flour",
+"1 1/4 cups white chocolate chips"
+],
+"steps": [
+"Preheat oven to 350°F.",
+"Whisk flour and baking soda together; set aside.",
+"Cream butter and both sugars, then beat in the dry pudding mix.",
+"Beat in eggs and vanilla until smooth.",
+"Stir in the flour mixture, then fold in white chocolate chips.",
+"Roll into 1-inch balls on a parchment-lined sheet.",
+"Bake 8-9 minutes, pulling them before they brown."
+],
+"links": [
+{
+"url": "https://thebestblogrecipes.com/banana-pudding-cookies-with-white-chocolate-chips/",
+"kind": "web",
+"site": "thebestblogrecipes.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "blackened-salmon",
+"title": "Blackened Salmon",
+"cat": "Seafood",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.allrecipes.com/recipe/36487/blackened-salmon-fillets/",
+"kind": "web",
+"site": "allrecipes.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "bananas-foster-popsicles",
+"title": "Bananas Foster Popsicles",
+"cat": "Frozen Treats",
+"yield": "6 popsicles",
+"time": "20 min + 3 hr freezing",
+"ingredients": [
+"2 large ripe bananas, thinly sliced",
+"2 tbsp brown sugar",
+"1 tbsp butter",
+"1/2 tsp cinnamon",
+"1/2 cup Greek yogurt",
+"1/2 cup milk",
+"1 tsp vanilla extract",
+"1 tsp rum extract (or rum)"
+],
+"steps": [
+"Microwave bananas, brown sugar, butter and cinnamon in 30-second bursts, stirring, until soft.",
+"Let cool.",
+"Blend with yogurt, milk, vanilla and rum extract until smooth.",
+"Pour into molds and freeze until solid, a few hours."
+],
+"links": [
+{
+"url": "https://snappygourmet.com/bananas-foster-popsicles/",
+"kind": "web",
+"site": "snappygourmet.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "fruity-pebbles-popsicles",
+"title": "Fruity Pebbles Popsicles",
+"cat": "Frozen Treats",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.delish.com/cooking/recipe-ideas/a31195791/frozen-fruity-pebbles-yogurt-pops-recipe/",
+"kind": "web",
+"site": "delish.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "key-lime-pie-popsicles",
+"title": "Key Lime Pie Popsicles",
+"cat": "Frozen Treats",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.delish.com/cooking/recipe-ideas/a31195791/frozen-fruity-pebbles-yogurt-pops-recipe/",
+"kind": "web",
+"site": "delish.com"
+}
+],
+"note": "The saved link is the same one as the Fruity Pebbles pops, so the key lime recipe may need a new link.",
+"source": "link"
+},
+{
+"id": "baileys-irish-cream-popsicles",
+"title": "Baileys Irish Cream Popsicles",
+"cat": "Frozen Treats",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.delish.com/cooking/recipe-ideas/a32883361/baileys-irish-coffee-popsicles-recipe/",
+"kind": "web",
+"site": "delish.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "mint-chocolate-chip-popsicles",
+"title": "Mint Chocolate Chip Popsicles",
+"cat": "Frozen Treats",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.delish.com/cooking/recipe-ideas/a32883361/baileys-irish-coffee-popsicles-recipe/",
+"kind": "web",
+"site": "delish.com"
+}
+],
+"note": "The saved link is the same one as the Baileys pops, so the mint chip recipe may need a new link.",
+"source": "link"
+},
+{
+"id": "teaberry-popsicles",
+"title": "Teaberry Popsicles",
+"cat": "Frozen Treats",
+"yield": "About 1 1/2 quarts",
+"time": "Plus chilling overnight",
+"ingredients": [
+"1 1/2 cups whole milk",
+"1 1/2 cups heavy cream",
+"4 large egg yolks",
+"2/3 cup sugar",
+"1 tsp teaberry extract",
+"1/2 tsp vanilla extract",
+"3 drops red food coloring",
+"Pinch of salt"
+],
+"steps": [
+"Set up an ice bath with a strainer over a bowl nearby.",
+"Heat milk and cream on low until just bubbling; don't boil.",
+"Whisk yolks and sugar until pale.",
+"Off the heat, stir the extracts into the milk.",
+"Temper the yolks with some warm milk, then return everything to the pan.",
+"Cook on low, stirring constantly, to 170°F.",
+"Strain into the bowl over the ice bath and stir until cool.",
+"Chill several hours or overnight, then churn in an ice cream maker."
+],
+"links": [
+{
+"url": "https://www.acoalcrackerinthekitchen.com/2019/06/17/homemade-teaberry-ice-cream/",
+"kind": "web",
+"site": "acoalcrackerinthekitchen.com"
+}
+],
+"note": "Saved link is a teaberry ice cream base. Freeze it in popsicle molds instead of churning.",
+"source": "web"
+},
+{
+"id": "cheeseburger-sliders",
+"title": "Cheeseburger Sliders",
+"cat": "Beef & Pork",
+"yield": "24 sliders",
+"time": "30 min",
+"ingredients": [
+"2 lb lean ground beef",
+"1/2 tbsp olive oil",
+"1 tsp salt",
+"1 tsp black pepper",
+"1 tsp garlic powder",
+"1/2 large yellow onion, finely diced",
+"1/4 cup mayonnaise",
+"8 slices cheddar cheese",
+"6 oz cheddar, shredded",
+"24 dinner rolls (2 packs of 12)",
+"2 tbsp butter, melted",
+"1 tbsp sesame seeds"
+],
+"steps": [
+"Preheat oven to 350°F and butter a rimmed baking sheet.",
+"Brown the beef and onion in oil over medium-high, seasoning with salt, pepper and garlic powder.",
+"Spoon off the fat and stir in the mayonnaise.",
+"Slice rolls in half; set bottoms on the sheet and layer with sliced cheddar.",
+"Spread the beef on top and sprinkle with shredded cheddar.",
+"Add the roll tops, brush with melted butter and sprinkle with sesame seeds.",
+"Bake 12-15 minutes until melty and golden."
+],
+"links": [
+{
+"url": "https://natashaskitchen.com/cheeseburger-sliders/",
+"kind": "web",
+"site": "natashaskitchen.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "roasted-tomatoes",
+"title": "Roasted Tomatoes",
+"cat": "Sides",
+"yield": "6 servings",
+"time": "40 min",
+"ingredients": [
+"2 lb small tomatoes, halved",
+"2-3 garlic cloves, minced",
+"Kosher salt and black pepper",
+"2 tsp fresh thyme leaves",
+"1 tsp sumac",
+"1/2 tsp Aleppo pepper",
+"1/4 cup extra virgin olive oil",
+"Crumbled feta (optional)"
+],
+"steps": [
+"Preheat oven to 450°F.",
+"Toss tomatoes with garlic, salt, pepper, thyme, sumac, Aleppo pepper and olive oil.",
+"Spread cut side up in one layer on a rimmed sheet pan (no parchment).",
+"Roast 30-35 minutes until collapsed and tender.",
+"Garnish with thyme and feta. Serve warm or room temp."
+],
+"links": [
+{
+"url": "https://www.themediterraneandish.com/quick-oven-roasted-tomato-recipe-with-thyme-and-feta/",
+"kind": "web",
+"site": "themediterraneandish.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "king-of-pops-interview",
+"title": "King of Pops Interview",
+"cat": "Tips & Ideas",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://youtu.be/FCzfg3zYBL8",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "ice-cream-base",
+"title": "Ice Cream Base",
+"cat": "Frozen Treats",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://cooking.nytimes.com/recipes/1016605-the-only-ice-cream-recipe-youll-ever-need",
+"kind": "web",
+"site": "cooking.nytimes.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "choco-taco-waffle-shells",
+"title": "Choco Taco Waffle Shells",
+"cat": "Frozen Treats",
+"yield": "16-18 choco tacos",
+"time": "About 1 hr active + 4 hr freezing",
+"ingredients": [
+"Fudge: 1/3 cup heavy cream, 2 tbsp corn syrup, 1/3 cup light brown sugar, 2 tbsp cocoa, 1/4 tsp salt, 3.5 oz bittersweet chocolate, 1 tbsp butter, 1/2 tsp vanilla",
+"Ice cream: 2 cups heavy cream, 1 can (15 oz) sweetened condensed milk",
+"Shells: 2 eggs, 2 egg whites, 1 tsp salt, 1 tsp vanilla, 1/4 cup + 1 tbsp light brown sugar, 1 cup flour, 4 tbsp melted butter, 2 tbsp milk",
+"Coating: 6 oz bittersweet or semisweet chocolate, 1/2 cup chopped peanuts"
+],
+"steps": [
+"Simmer the fudge ingredients (except butter and vanilla) 3 minutes, then stir in butter and vanilla and cool.",
+"Whip cream and condensed milk to soft peaks.",
+"Layer the cream in a lined loaf pan, swirling in fudge; freeze 4 hours or overnight.",
+"Whisk eggs, whites, salt, vanilla and sugar; mix in flour, then the warm butter and milk.",
+"Cook a tablespoon of batter at a time in a waffle cone maker, 1-2 minutes.",
+"Drape each warm shell over a thin paper-towel-lined book to form a taco; cool.",
+"Fill shells with softened ice cream and freeze 1 hour.",
+"Dip tops in melted chocolate, sprinkle peanuts, refreeze 15 minutes."
+],
+"links": [
+{
+"url": "https://www.acozykitchen.com/homemade-choco-tacos",
+"kind": "web",
+"site": "acozykitchen.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "beef-enchiladas",
+"title": "Beef Enchiladas",
+"cat": "Beef & Pork",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.allrecipes.com/recipe/26589/beef-enchiladas-ii/",
+"kind": "web",
+"site": "allrecipes.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "creamy-prasini-salata",
+"title": "Creamy Prasini Salata",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/157528573887889",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "chicken-parm-cauliflower-steaks",
+"title": "Chicken Parm Cauliflower Steaks",
+"cat": "Chicken",
+"yield": "3 servings",
+"time": "50 min",
+"ingredients": [
+"1 large head cauliflower, sliced into steaks",
+"3 tbsp olive oil",
+"Garlic powder, onion powder, Italian seasoning, salt",
+"3 tbsp pesto (or marinara)",
+"3 chicken breasts",
+"2 tbsp olive oil",
+"1/2 cup marinara sauce",
+"1 cup shredded mozzarella",
+"3 tbsp grated Parmesan",
+"Parsley and chili flakes to garnish"
+],
+"steps": [
+"Preheat oven to 425°F.",
+"Brush cauliflower steaks with oil, season and bake 15 minutes.",
+"Pat chicken dry, brush with oil and season both sides.",
+"Top each cauliflower steak with 1 tbsp pesto and a chicken breast.",
+"Spoon marinara over the chicken, then add mozzarella and Parmesan.",
+"Bake 25-30 minutes until the chicken is cooked through."
+],
+"links": [
+{
+"url": "https://hungryhappens.net/one-pan-chicken-parmesan-cauliflower-steaks/",
+"kind": "web",
+"site": "hungryhappens.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "one-pan-tuscan-salmon",
+"title": "One Pan Tuscan Salmon",
+"cat": "Seafood",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/556272579930481",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "crock-pot-cubed-steak",
+"title": "Crock Pot Cubed Steak",
+"cat": "Crockpot",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.tiktok.com/@cookinginthemidwest/video/7069511615607131438",
+"kind": "video",
+"site": "TikTok"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "marry-me-chicken-pasta",
+"title": "Marry Me Chicken Pasta",
+"cat": "Pasta",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/944053633712164",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "chocolate-chip-cookies",
+"title": "Chocolate Chip Cookies",
+"cat": "Desserts",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/2484458958368074",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "grilled-burrito-wrap",
+"title": "Grilled Burrito Wrap",
+"cat": "Tips & Ideas",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://twitter.com/thefigen_/status/1654165110930259969",
+"kind": "video",
+"site": "X"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "poached-halibut-with-tomato-basil-white-wine-sauce",
+"title": "Poached Halibut with Tomato Basil White Wine Sauce",
+"cat": "Seafood",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://youtu.be/sur6RJCLG54",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "mason-jar-rice-noodle-soup",
+"title": "Mason Jar Rice Noodle Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.tiktok.com/@leels_/video/7218707455981767978",
+"kind": "video",
+"site": "TikTok"
+},
+{
+"url": "https://www.tiktok.com/@tovahnovak/video/7148550776267328773",
+"kind": "video",
+"site": "TikTok"
+},
+{
+"url": "https://youtu.be/31PBGPlgIRg",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "mississippi-chicken-sandwiches",
+"title": "Mississippi Chicken Sandwiches",
+"cat": "Chicken",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/632900778719968",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "mississippi-pot-roast",
+"title": "Mississippi Pot Roast",
+"cat": "Crockpot",
+"yield": "8 servings",
+"time": "8 hr (slow cooker)",
+"ingredients": [
+"1 chuck roast (3-4 lb)",
+"1 packet ranch dressing mix",
+"1 packet au jus gravy mix",
+"1/4 cup butter",
+"4-5 pepperoncini peppers"
+],
+"steps": [
+"Place the roast in the slow cooker.",
+"Sprinkle the ranch and au jus mixes on top.",
+"Add the pepperoncini and the butter.",
+"Cook on low for 8 hours.",
+"Shred and serve over noodles, rice or mashed potatoes."
+],
+"links": [
+{
+"url": "https://belleofthekitchen.com/mississippi-pot-roast/",
+"kind": "web",
+"site": "belleofthekitchen.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "lemon-honey-asparagus",
+"title": "Lemon Honey Asparagus",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/955447468980390",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "tzatziki-sauce",
+"title": "Tzatziki Sauce",
+"cat": "Sauces",
+"yield": "4 servings",
+"time": "10 min + 30 min chill",
+"ingredients": [
+"1 large cucumber, peeled, seeded and shredded",
+"Salt to taste",
+"10 oz Greek yogurt",
+"2 tbsp fresh dill, chopped",
+"2 tbsp olive oil",
+"1-2 tsp red wine vinegar",
+"2 cloves garlic, crushed"
+],
+"steps": [
+"Pat the shredded cucumber with paper towels to remove excess liquid.",
+"Mix yogurt, dill, oil, garlic, vinegar and salt.",
+"Fold in the cucumber and adjust seasoning.",
+"Chill at least 30 minutes so the flavors meld."
+],
+"links": [
+{
+"url": "https://hungryhappens.net/easy-greek-tsatziki-sauce/",
+"kind": "web",
+"site": "hungryhappens.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "blackberry-margaritas-with-pitcher-recipe",
+"title": "Blackberry Margaritas (with pitcher recipe)",
+"cat": "Drinks",
+"yield": "1 drink (pitcher makes 5)",
+"time": "5 min",
+"ingredients": [
+"Rim: 1 tbsp sugar + 1 tbsp salt",
+"1 1/2 oz silver tequila",
+"3 tbsp fresh lime juice",
+"1 1/2 tbsp fresh orange juice",
+"2 tsp agave nectar or simple syrup",
+"1/4 cup blackberries",
+"Ice, lime wedges",
+"PITCHER: 1 cup tequila, 1 cup lime juice, 1 cup orange juice, 3 tbsp + 1 tsp agave, 1 1/4 cups blackberries"
+],
+"steps": [
+"Rub the glass rim with lime and dip in the sugar-salt mix.",
+"Lightly muddle 2 tbsp blackberries in the glass and fill with ice.",
+"Shake tequila, lime, orange juice and agave with ice for 30 seconds.",
+"Strain over the ice and garnish with berries and lime.",
+"Pitcher: muddle half the berries, stir in everything else (no ice). Keeps chilled up to 4 hours."
+],
+"links": [
+{
+"url": "https://www.wellplated.com/blackberry-margarita/",
+"kind": "web",
+"site": "wellplated.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "grilled-stuffed-burrito-pouch",
+"title": "Grilled Stuffed Burrito Pouch",
+"cat": "Tips & Ideas",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://twitter.com/thefigen_/status/1684648924278112257",
+"kind": "video",
+"site": "X"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "homemade-pickles",
+"title": "Homemade Pickles",
+"cat": "Pickles",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/659151429411560",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "feta-pesto-egg-avocado-toast",
+"title": "Feta Pesto Egg Avocado Toast",
+"cat": "Breakfast",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1724035921371097",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "mac-and-cheese-reel",
+"title": "Mac and Cheese (reel)",
+"cat": "Pasta",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/833164930993550",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "one-pot-tortellini-soup",
+"title": "One Pot Tortellini Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/956632925430352",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "broccoli-feta-soup",
+"title": "Broccoli Feta Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/3444491272482460",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "crock-pot-bbq-ribs",
+"title": "Crock Pot BBQ Ribs",
+"cat": "Crockpot",
+"yield": "6 servings",
+"time": "3-9 hr (slow cooker)",
+"ingredients": [
+"2 cups barbecue sauce",
+"2 tbsp brown sugar",
+"3 tbsp minced garlic",
+"2 tbsp Worcestershire sauce",
+"1 tbsp cayenne pepper (optional)",
+"1/4 tsp salt",
+"4 lb baby back pork ribs"
+],
+"steps": [
+"Spray a 6-quart slow cooker.",
+"Remove the membrane from the ribs and place them in the cooker.",
+"Mix BBQ sauce, brown sugar, garlic, Worcestershire and cayenne; set half aside in the fridge.",
+"Cover ribs with the other half, season, and cook on low 7-9 hours or high 3-5 hours.",
+"Move ribs to a lined baking sheet.",
+"Mix some cooking juices into the reserved sauce and baste the ribs.",
+"Broil or grill about 10 minutes until charred at the edges. Serve with extra sauce."
+],
+"links": [
+{
+"url": "https://cafedelites.com/slow-cooker-barbecue-ribs/",
+"kind": "web",
+"site": "cafedelites.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "chicken-chorizo-soup",
+"title": "Chicken Chorizo Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.bbc.co.uk/food/recipes/hearty_chicken_and_08628",
+"kind": "web",
+"site": "bbc.co.uk"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "italian-broccoli-chicken-tortellini-soup",
+"title": "Italian Broccoli Chicken Tortellini Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/695753272062300",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "strawberry-brownies",
+"title": "Strawberry Brownies",
+"cat": "Desserts",
+"yield": "9-12 brownies",
+"time": "30 min",
+"ingredients": [
+"1 box strawberry cake mix",
+"2 large eggs",
+"1/3 cup salted butter, melted (or oil)",
+"1 tsp strawberry extract",
+"Glaze: 3/4 cup powdered sugar, 2 tbsp strawberry preserves, 1 1/2 tbsp milk"
+],
+"steps": [
+"Preheat oven to 350°F and line an 8x8 pan with greased parchment.",
+"Mix cake mix, eggs, butter and extract; batter will be very thick.",
+"Spread in the pan and bake 18-25 minutes until a toothpick comes out clean.",
+"Cool completely.",
+"Whisk the glaze, spread over the brownies and cut."
+],
+"links": [
+{
+"url": "https://www.thecountrycook.net/strawberry-brownies/#recipe",
+"kind": "web",
+"site": "thecountrycook.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "lasagna-soup",
+"title": "Lasagna Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/320616000574409",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "egg-sandwich-tip",
+"title": "Egg Sandwich Tip",
+"cat": "Breakfast",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/637519408516901",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "dutch-oven-bread",
+"title": "Dutch Oven Bread",
+"cat": "Breads",
+"yield": "1 loaf",
+"time": "50 min bake + 18-24 hr rise",
+"ingredients": [
+"1 1/2 cups warm water (105°F)",
+"2 tsp active dry yeast",
+"3 cups all-purpose flour",
+"1 1/2 tsp sea salt",
+"1/2 cup shredded Parmesan",
+"1/4 cup flour for the board"
+],
+"steps": [
+"Mix warm water and yeast; let sit 10-15 minutes.",
+"Combine flour, salt and Parmesan in a large bowl.",
+"Stir in the yeast mixture, cover tightly and leave at room temp 18-24 hours.",
+"Preheat oven to 450°F with a 3-quart Dutch oven and lid inside.",
+"Shape dough into a ball on a floured board, handling as little as possible.",
+"Bake covered 30 minutes, then uncovered 15 minutes until golden.",
+"Cool on a rack before slicing."
+],
+"links": [
+{
+"url": "https://spaceshipsandlaserbeams.com/no-knead-bread/",
+"kind": "web",
+"site": "spaceshipsandlaserbeams.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "crockpot-turkey-breast",
+"title": "Crockpot Turkey Breast",
+"cat": "Crockpot",
+"yield": "10 servings",
+"time": "4-7 hr (slow cooker)",
+"ingredients": [
+"1/4 cup butter, softened",
+"4 cloves garlic, minced",
+"2 tsp each fresh rosemary, thyme and parsley",
+"5 tsp sea salt",
+"1/2 tsp black pepper",
+"1/2 tsp paprika",
+"7 lb bone-in turkey breast",
+"1 large onion, thickly sliced",
+"1/2 cup chicken broth"
+],
+"steps": [
+"Mash butter, garlic, herbs, salt, pepper and paprika.",
+"Pat the turkey very dry.",
+"Rub butter under the skin and over the top and sides.",
+"Grease the slow cooker, add onion and broth, set turkey on top skin side up.",
+"Cook on Low 6-7 hours or High 3.5-4.5 hours to 155-160°F in the thickest part.",
+"Broil 4-8 minutes to brown the skin.",
+"Rest 10 minutes (to 165°F), then slice. Save the juices for gravy."
+],
+"links": [
+{
+"url": "https://www.wholesomeyum.com/crock-pot-slow-cooker-turkey-breast-recipe/",
+"kind": "web",
+"site": "wholesomeyum.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "smashed-potato-cakes",
+"title": "Smashed Potato Cakes",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/657971116454287",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "cheerwine-sauce-meatballs",
+"title": "Cheerwine Sauce Meatballs",
+"cat": "Crockpot",
+"yield": "Party batch",
+"time": "3-4 hr (slow cooker)",
+"ingredients": [
+"1 jar (16 oz) Cackalacky Cheerwine Sweet Sauce",
+"1-2 lb frozen meatballs"
+],
+"steps": [
+"Put frozen meatballs in the crockpot.",
+"Pour the sauce over.",
+"Cook covered on HIGH 3-4 hours, stirring gently about once an hour.",
+"Serve as an app or on King's Hawaiian rolls as sliders."
+],
+"links": [
+{
+"url": "https://cackalacky.com/pages/cackalacky®-cheerwine®-meatball-recipe",
+"kind": "web",
+"site": "cackalacky.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "crockpot-hot-dog-chili",
+"title": "Crockpot Hot Dog Chili",
+"cat": "Crockpot",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.persnicketyplates.com/crockpot-hot-dog-chili/",
+"kind": "web",
+"site": "persnicketyplates.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "one-pot-spaghetti",
+"title": "One Pot Spaghetti",
+"cat": "Pasta",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/3566744986930365",
+"kind": "video",
+"site": "Facebook"
+},
+{
+"url": "https://www.facebook.com/reel/395489256308772",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "italian-sausage-soup",
+"title": "Italian Sausage Soup",
+"cat": "Soups",
+"yield": "6 servings",
+"time": "40 min",
+"ingredients": [
+"1 lb Italian sausage",
+"1 medium onion, chopped",
+"2 carrots, chopped",
+"1 rib celery, chopped",
+"1 zucchini, diced",
+"2 cloves garlic, minced",
+"1 1/2 tsp Italian seasoning",
+"4 cups low-sodium chicken broth",
+"2 cans (14.5 oz) fire-roasted tomatoes",
+"1 can (15 oz) cannellini beans, drained",
+"1 cup uncooked elbow noodles",
+"Thyme, red pepper flakes, Parmesan, salt and pepper"
+],
+"steps": [
+"Brown the sausage in a Dutch oven over medium heat.",
+"When half browned, add onion, carrots and celery; cook 5 minutes.",
+"Add zucchini and cook until softened.",
+"Lower heat, add garlic and Italian seasoning for 1 minute.",
+"Add broth, tomatoes and beans; bring to a low boil.",
+"Stir in noodles and simmer until tender.",
+"Season and top with thyme, pepper flakes and Parmesan."
+],
+"links": [
+{
+"url": "https://www.smalltownwoman.com/italian-sausage-soup/",
+"kind": "web",
+"site": "smalltownwoman.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "olive-garden-dressing-cheesy-crockpot-chicken-and-pasta",
+"title": "Olive Garden Dressing Cheesy Crockpot Chicken and Pasta",
+"cat": "Crockpot",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://x.com/stillgray/status/1734973493949911213",
+"kind": "video",
+"site": "X"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "bread-dipping-app",
+"title": "Bread Dipping App",
+"cat": "Apps & Dips",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://x.com/southdallasfood/status/1736089237697507559",
+"kind": "video",
+"site": "X"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "cheesy-chicken-broccoli-and-rice-bake",
+"title": "Cheesy Chicken, Broccoli and Rice Bake",
+"cat": "Chicken",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.tiktok.com/@fooddudescook/video/7304658390830026026",
+"kind": "video",
+"site": "TikTok"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "hibachi-steak-and-fried-rice",
+"title": "Hibachi Steak and Fried Rice",
+"cat": "Beef & Pork",
+"yield": "4 servings",
+"time": "30 min + 1 hr marinating",
+"ingredients": [
+"Steak: 1 1/2 lb NY strip in 1 1/2-inch cubes, 2 tbsp soy sauce, 2 tbsp sesame oil, 4 garlic cloves, 1 tbsp ginger paste, 1 tbsp Worcestershire, 2 tbsp honey",
+"Rice: 6 cups cooked cold basmati rice, 2 tbsp sesame oil, 1 onion diced, 3 eggs, 12 oz frozen mixed veg (thawed), 1/4 cup soy sauce, 2 tbsp butter, 3 garlic cloves, 1 tbsp ginger paste, 1 tbsp sesame seeds",
+"Yum yum sauce: 1/2 cup mayo, 1/4 cup ketchup, 1 tbsp sriracha, salt"
+],
+"steps": [
+"Whisk the marinade, toss with steak and refrigerate at least 1 hour.",
+"Heat a griddle or two pans on high for 4 minutes.",
+"Add sesame oil, rice, onion and eggs; cook 3 minutes, mixing.",
+"Stir in the vegetables.",
+"Add soy sauce, butter, garlic, ginger and sesame seeds; cook 5 minutes until golden.",
+"Push rice aside and sear the steak a few minutes per side.",
+"Stir together the yum yum sauce and serve."
+],
+"links": [
+{
+"url": "https://hungryhappens.net/easy-hibachi-steak-and-fried-rice/",
+"kind": "web",
+"site": "hungryhappens.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "buzzed-ice-fruit",
+"title": "Buzzed Ice Fruit",
+"cat": "Drinks",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1034893774415213",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "cajun-chicken-pasta",
+"title": "Cajun Chicken Pasta",
+"cat": "Pasta",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://frenchy.fun/creamy-cajun-chicken-pasta/",
+"kind": "web",
+"site": "frenchy.fun"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "fried-pickle-dip",
+"title": "Fried Pickle Dip",
+"cat": "Apps & Dips",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1750227582112402",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "crockpot-bbq-sliders",
+"title": "Crockpot BBQ Sliders",
+"cat": "Crockpot",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.tiktok.com/@fooddudescook/video/7309994320902278443",
+"kind": "video",
+"site": "TikTok"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "lexington-red-slaw",
+"title": "Lexington Red Slaw",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.seriouseats.com/lexington-style-red-coleslaw-recipe",
+"kind": "web",
+"site": "seriouseats.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "korean-marinated-eggs",
+"title": "Korean Marinated Eggs",
+"cat": "Apps & Dips",
+"yield": "10 eggs",
+"time": "35 min + 2 hr marinating",
+"ingredients": [
+"10 eggs",
+"4 cups water + 5 g dried kelp + 200 g Korean radish (for stock)",
+"1 cup soy sauce",
+"1 cup kelp-radish stock",
+"1/2 cup sugar",
+"2 scallions, chopped",
+"1/2 onion, diced",
+"2 jalapeños, seeded and diced (optional)",
+"1 tbsp minced garlic",
+"1 tbsp sesame seeds",
+"Sesame oil to finish"
+],
+"steps": [
+"Boil eggs in salted water 6-7 minutes, then ice bath and peel.",
+"Simmer kelp and radish in water 20 minutes; cool the stock.",
+"Stir soy sauce, 1 cup stock and sugar until dissolved.",
+"Mix in garlic, onion, scallions, jalapeños and sesame seeds.",
+"Marinate eggs 2 to 24 hours.",
+"Serve over hot rice with some marinade and a drizzle of sesame oil."
+],
+"links": [
+{
+"url": "https://www.facebook.com/reel/885706179859014",
+"kind": "video",
+"site": "Facebook"
+},
+{
+"url": "https://chefchrischo.com/korean-soy-marinated-eggs/",
+"kind": "web",
+"site": "chefchrischo.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "cowboy-butter-for-steak",
+"title": "Cowboy Butter for Steak",
+"cat": "Sauces",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/895470681952912",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "chicken-orzo-soup",
+"title": "Chicken Orzo Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1430971577532420",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "pepperoni-pizza-cake",
+"title": "Pepperoni Pizza Cake",
+"cat": "Apps & Dips",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1412659789327016",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "mini-taco-app",
+"title": "Mini Taco App",
+"cat": "Apps & Dips",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1294511204457212",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "crockpot-loaded-baked-potato-soup",
+"title": "Crockpot Loaded Baked Potato Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/832517145026428",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "chicken-tender-sauce",
+"title": "Chicken Tender Sauce",
+"cat": "Sauces",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/468410755304105",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "mcgriddle-bites",
+"title": "McGriddle Bites",
+"cat": "Breakfast",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/1046821859944101",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "chicken-parm-soup",
+"title": "Chicken Parm Soup",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/reel/288724087543940",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "panera-soba-noodle-broth-bowl",
+"title": "Panera Soba Noodle Broth Bowl",
+"cat": "Soups",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "http://www.sweetloveandginger.com/paneras-soba-noodle-broth-bowl-wi/",
+"kind": "web",
+"site": "sweetloveandginger.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "lemon-pepper-and-herb-chicken-marinade",
+"title": "Lemon Pepper and Herb Chicken Marinade",
+"cat": "Sauces",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "http://www.sweetloveandginger.com/pantry-lemon-pepper-herb-chicken/",
+"kind": "web",
+"site": "sweetloveandginger.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "sausage-balls",
+"title": "Sausage Balls",
+"cat": "Apps & Dips",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://youtube.com/shorts/7VURXZpAMaI",
+"kind": "video",
+"site": "YouTube"
+},
+{
+"url": "https://www.facebook.com/reel/1349047122409216",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "veggie-sushi",
+"title": "Veggie Sushi",
+"cat": "Seafood",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://youtu.be/xbHx5SKquSc",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "orzo-feta-tomato-broth-soup",
+"title": "Orzo Feta Tomato Broth Soup",
+"cat": "Soups",
+"yield": "4 servings",
+"time": "40 min",
+"ingredients": [
+"4 cups water",
+"4 cups vegetable broth",
+"2 medium tomatoes, quartered",
+"2 tbsp olive oil",
+"Salt and pepper",
+"3/4 cup orzo",
+"3/4 block feta, crumbled"
+],
+"steps": [
+"Add water, broth, tomatoes, oil, salt and pepper to a large pot.",
+"Bring to a boil, then cook 5 minutes on medium-low.",
+"Stir in the orzo and cover.",
+"Cook 20-25 minutes until al dente, stirring now and then.",
+"Off the heat, stir in the feta."
+],
+"links": [
+{
+"url": "https://hungryhappens.net/tomato-feta-soup/#recipe",
+"kind": "web",
+"site": "hungryhappens.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "cheesy-scalloped-potatoes",
+"title": "Cheesy Scalloped Potatoes",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://youtu.be/zSHWFp4QzKQ",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "greek-green-beans-and-potatoes",
+"title": "Greek Green Beans and Potatoes",
+"cat": "Sides",
+"yield": "4 servings",
+"time": "50 min",
+"ingredients": [
+"1/2 cup olive oil",
+"1 small onion, diced",
+"3 cloves garlic, minced",
+"2 tbsp tomato paste",
+"2 Yukon gold potatoes, peeled and chunked",
+"Salt and pepper",
+"2 lb green beans, stemmed",
+"2 large tomatoes, grated",
+"2 tsp sugar",
+"1 1/2 cups hot water, divided",
+"1/3 cup chopped parsley"
+],
+"steps": [
+"Sauté onion in olive oil 1-2 minutes.",
+"Add garlic for 15 seconds, then stir in tomato paste.",
+"Add potatoes, cook 2 minutes and season.",
+"Mix sugar into the grated tomatoes.",
+"Add green beans, tomato mixture and 1 cup hot water; bring to a boil.",
+"Cover and simmer about 20 minutes.",
+"Uncover and cook 15 more minutes until saucy and tender, adding water if needed.",
+"Toss in parsley."
+],
+"links": [
+{
+"url": "https://hungryhappens.net/greek-green-beans-fasolakia-ladera/",
+"kind": "web",
+"site": "hungryhappens.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "panda-express-orange-chicken",
+"title": "Panda Express Orange Chicken",
+"cat": "Chicken",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://m.youtube.com/watch?v=N_87Ow7HTdQ",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "tranquility-cocktail",
+"title": "Tranquility Cocktail",
+"cat": "Drinks",
+"yield": "",
+"time": "",
+"ingredients": [
+"Coconut rum",
+"Lavender simple syrup",
+"Fresh mint",
+"Grilled orange juice",
+"Splash of soda"
+],
+"steps": [
+"Grill orange halves and squeeze the juice.",
+"Muddle mint with lavender simple syrup.",
+"Add coconut rum and grilled orange juice over ice, stir, and top with a splash of soda."
+],
+"links": [],
+"note": "An original combo.",
+"source": "notes"
+},
+{
+"id": "cowboy-beef-vegetable-soup",
+"title": "Cowboy Beef Vegetable Soup",
+"cat": "Soups",
+"yield": "8 servings",
+"time": "30 min",
+"ingredients": [
+"2 tbsp olive oil",
+"1 yellow onion, diced",
+"3 stalks celery, diced",
+"4 cloves garlic, minced",
+"2 lb ground beef",
+"1 lb Yukon Gold potatoes, 1-inch pieces",
+"4 carrots, sliced",
+"1 can (14.5 oz) green beans, drained",
+"3 tbsp tomato paste",
+"1 can (14.5 oz) diced tomatoes",
+"1 can (15 oz) black-eyed peas, drained",
+"1 can (15 oz) corn, drained",
+"4-6 cups beef broth",
+"2 tsp Italian seasoning",
+"1 tsp smoked paprika",
+"2 tsp chili powder",
+"Salt, pepper, red pepper flakes"
+],
+"steps": [
+"Cook onion and celery in oil in a Dutch oven 2-3 minutes.",
+"Add garlic for 1-2 minutes.",
+"Brown the beef.",
+"Stir in everything else with 4 cups broth, adding more for a thinner soup.",
+"Boil, then cover and simmer 14-16 minutes until potatoes are tender.",
+"Season to taste and serve hot."
+],
+"links": [
+{
+"url": "https://whatmollymade.com/cowboy-soup/",
+"kind": "web",
+"site": "whatmollymade.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "spinach-tortellini-soup",
+"title": "Spinach Tortellini Soup",
+"cat": "Soups",
+"yield": "4 servings",
+"time": "15 min",
+"ingredients": [
+"6 cups low-sodium chicken stock",
+"1 package (9 oz) cheese tortellini",
+"1 package (10 oz) frozen chopped spinach, thawed and squeezed",
+"1-2 tsp minced garlic",
+"1 can (14.5 oz) Italian-style stewed tomatoes",
+"Dried basil, salt, pepper",
+"Grated Parmesan"
+],
+"steps": [
+"Bring stock to a simmer.",
+"Add tortellini and simmer 3 minutes.",
+"Stir in spinach, garlic, tomatoes and basil; season.",
+"Simmer 2-3 more minutes. Serve with Parmesan."
+],
+"links": [
+{
+"url": "https://www.foodnetwork.com/recipes/spinach-tortellini-soup-recipe-1958087",
+"kind": "web",
+"site": "foodnetwork.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "creamy-italian-sausage-tortellini-soup",
+"title": "Creamy Italian Sausage Tortellini Soup",
+"cat": "Soups",
+"yield": "About 6 servings",
+"time": "30 min",
+"ingredients": [
+"1 lb Italian sausage, casings removed",
+"1 medium onion, finely diced",
+"2 cloves garlic, minced",
+"1/2 tsp ground fennel (optional)",
+"1/2 tsp red pepper flakes (optional)",
+"4 cups low-sodium chicken broth",
+"1 can (14.5 oz) petite diced tomatoes",
+"8 oz small pasta (ditalini)",
+"1 tsp Italian seasoning",
+"1/2 cup grated Parmesan",
+"4 oz cream cheese, softened",
+"1/2 cup heavy cream",
+"Salt, pepper, parsley"
+],
+"steps": [
+"Brown sausage and onion, breaking into crumbles; drain if needed.",
+"Add garlic, fennel and pepper flakes for 1 minute.",
+"Add broth, tomatoes, pasta and Italian seasoning; bring to a boil.",
+"Simmer 6-8 minutes until the pasta is al dente.",
+"Stir in Parmesan, cream cheese and cream until smooth.",
+"Season and finish with parsley."
+],
+"links": [
+{
+"url": "https://belaya.info/creamy-parmesan-italian-sausage-soup-recipe.html",
+"kind": "web",
+"site": "belaya.info"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "cheddar-bay-sausage-balls",
+"title": "Cheddar Bay Sausage Balls",
+"cat": "Apps & Dips",
+"yield": "About 5 dozen",
+"time": "30 min",
+"ingredients": [
+"1 box (11.36 oz) Red Lobster Cheddar Bay biscuit mix with its seasoning packet",
+"8 oz cream cheese, softened",
+"1 1/4 cups shredded cheddar",
+"1 lb uncooked breakfast sausage"
+],
+"steps": [
+"Preheat oven to 400°F.",
+"Mix everything together with a dough hook or by hand.",
+"Roll into 1-inch balls on a parchment-lined sheet (freeze here to make ahead).",
+"Bake 15-20 minutes until golden."
+],
+"links": [
+{
+"url": "https://www.plainchicken.com/cheddar-bay-sausage-balls-football/",
+"kind": "web",
+"site": "plainchicken.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "taco-ranch-bites",
+"title": "Taco Ranch Bites",
+"cat": "Apps & Dips",
+"yield": "75 bites",
+"time": "25 min",
+"ingredients": [
+"1 lb ground beef",
+"1 packet taco seasoning",
+"1 can (10 oz) Rotel, undrained",
+"2 cups shredded cheddar",
+"1 bottle (8 oz) ranch dressing",
+"5 packs (15 ct) frozen phyllo tart shells"
+],
+"steps": [
+"Preheat oven to 350°F.",
+"Brown the beef and drain.",
+"Add taco seasoning and Rotel; cook 5 minutes.",
+"Off the heat, stir in cheddar and ranch.",
+"Spoon into the phyllo shells.",
+"Bake 8-10 minutes until melty."
+],
+"links": [
+{
+"url": "https://www.plainchicken.com/taco-ranch-bites",
+"kind": "web",
+"site": "plainchicken.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "white-chicken-chili",
+"title": "White Chicken Chili",
+"cat": "Soups",
+"yield": "5 servings",
+"time": "45 min",
+"ingredients": [
+"1 tbsp olive oil",
+"1 small onion, chopped",
+"2 garlic cloves, minced",
+"2 1/2 cups low-sodium chicken broth",
+"2 cans (4 oz) diced green chiles",
+"1 1/2 tsp cumin",
+"1/4 tsp cayenne",
+"1/2 tsp oregano",
+"1/2 tsp paprika",
+"Juice of 1/2 lime",
+"Salt and pepper",
+"2 cans (15 oz) great northern beans, drained",
+"1 cup sour cream",
+"1 cup corn",
+"2 heaping cups shredded cooked chicken"
+],
+"steps": [
+"Sauté onion in oil until soft; add garlic 30 seconds.",
+"Add broth, chiles, spices, lime, salt and pepper.",
+"For creamier chili, blend a ladle of beans with a splash of broth.",
+"Add blended and whole beans and corn.",
+"Simmer uncovered 15-30 minutes.",
+"Off the heat stir in sour cream and chicken. Top with cilantro, cheese, avocado, chips."
+],
+"links": [
+{
+"url": "https://tastesbetterfromscratch.com/creamy-white-chicken-chili/",
+"kind": "web",
+"site": "tastesbetterfromscratch.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "holiday-mac-and-cheese",
+"title": "Holiday Mac and Cheese",
+"cat": "Pasta",
+"yield": "6+ servings",
+"time": "45 min",
+"ingredients": [
+"1 lb extra sharp cheddar, grated",
+"1 lb smoked gouda, grated",
+"1 lb three-pepper colby jack, grated",
+"1 lb low-moisture mozzarella, grated",
+"1 tbsp chicken bouillon",
+"1/2 cup (1 stick) butter",
+"1 tsp chipotle chili powder",
+"1/2 tsp paprika",
+"1/2 tsp black pepper",
+"1/2 tsp dry mustard",
+"16 oz heavy cream",
+"24 oz elbow pasta",
+"Parsley to garnish"
+],
+"steps": [
+"Preheat oven to 350°F.",
+"Grate and combine all cheeses; set aside 2 lb.",
+"Boil pasta in water with the bouillon; drain.",
+"Melt butter in a large shallow pan and toast the spices 1 minute.",
+"Add cream until bubbling, lower heat, stir in half the cheese until thick, then fold in pasta.",
+"Layer half the pasta, half the reserved cheese, the rest of the pasta, and the rest of the cheese in a 9x13.",
+"Bake about 15 minutes until melted and lightly browned. Rest 10 minutes."
+],
+"links": [
+{
+"url": "https://www.thegoldenbalance.com/recipes/recipe-gwg5s-92r27-d7b43",
+"kind": "web",
+"site": "thegoldenbalance.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "peruvian-green-beans",
+"title": "Peruvian Green Beans",
+"cat": "Sides",
+"yield": "6 servings",
+"time": "20 min",
+"ingredients": [
+"2 quarts water + 1 tbsp kosher salt",
+"1 lb green beans",
+"2 tbsp sesame oil",
+"1/2 cup thinly sliced onion",
+"1/2 cup diced red bell pepper",
+"1 tbsp minced garlic",
+"1 tbsp grated ginger",
+"2 tbsp tamari or soy sauce",
+"1 tsp kosher salt"
+],
+"steps": [
+"Blanch green beans in boiling salted water 3-5 minutes, then ice bath and drain.",
+"Heat sesame oil in a wok over medium-low; cook onion until lightly caramelized.",
+"Add red pepper, garlic and ginger until fragrant.",
+"Add beans and stir-fry until tender-crisp.",
+"Add tamari and salt, cook 1-2 minutes more and serve."
+],
+"links": [
+{
+"url": "https://southern-bytes.com/the-best-sauteed-green-beans-ever/",
+"kind": "web",
+"site": "southern-bytes.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "white-castle-stuffing",
+"title": "White Castle Stuffing",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.whitecastle.com/crave-central/recipes/white-castle-turkey-stuffing",
+"kind": "web",
+"site": "whitecastle.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "cracker-barrel-hashbrown-casserole",
+"title": "Cracker Barrel Hashbrown Casserole",
+"cat": "Sides",
+"yield": "10 servings",
+"time": "50 min",
+"ingredients": [
+"32 oz frozen shredded hash browns, thawed",
+"1/2 cup butter, melted",
+"1 can (10.5 oz) cream of chicken soup",
+"16 oz sour cream",
+"1/2 cup finely diced onion",
+"2 cups shredded Colby or cheddar, divided",
+"1/4 tsp black pepper"
+],
+"steps": [
+"Preheat oven to 350°F and grease a 9x13.",
+"Mix hash browns, butter, soup, sour cream, onion, 1 1/2 cups cheese and pepper.",
+"Spread in the dish and top with the remaining cheese.",
+"Bake 45-55 minutes until hot and bubbly."
+],
+"links": [
+{
+"url": "https://www.spendwithpennies.com/cracker-barrel-hashbrown-casserole-recipe/",
+"kind": "web",
+"site": "spendwithpennies.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "red-enchilada-chicken-pasta-and-salsa-verde-enchiladas",
+"title": "Red Enchilada Chicken Pasta and Salsa Verde Enchiladas",
+"cat": "Chicken",
+"yield": "4 servings",
+"time": "40 min",
+"ingredients": [
+"1 tsp olive oil",
+"2 cups shredded cooked chicken",
+"6 eight-inch tortillas",
+"2 cups salsa verde / green enchilada sauce",
+"2 garlic cloves, minced",
+"1/2 cup sour cream",
+"1/4 cup chopped cilantro",
+"1 cup shredded Jack or cheddar"
+],
+"steps": [
+"Heat oven to 350°F and grease a 2-quart dish.",
+"Cook garlic in oil 1 minute, add the salsa verde 1 minute more.",
+"Off heat stir in sour cream and cilantro; season.",
+"Reserve 1 cup sauce; mix chicken and half the cheese into the rest.",
+"Spread half the reserved sauce in the dish.",
+"Fill and roll tortillas, seam side down in the dish.",
+"Top with remaining sauce and cheese.",
+"Bake covered 15 minutes, uncovered 10 more. Rest 5 minutes and add cilantro."
+],
+"links": [
+{
+"url": "https://www.inspiredtaste.net/11767/salsa-verde-chicken-enchiladas/",
+"kind": "web",
+"site": "inspiredtaste.net"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "chicken-piccata-patties",
+"title": "Chicken Piccata Patties",
+"cat": "Chicken",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.facebook.com/61553025238602/videos/1907594213178866/",
+"kind": "video",
+"site": "Facebook"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "italian-summer-sushi-sammies",
+"title": "Italian Summer Sushi (Sammies)",
+"cat": "Apps & Dips",
+"yield": "About 30 pinwheels",
+"time": "15 min + 1 hr chill",
+"ingredients": [
+"8 oz cream cheese, softened",
+"About half a packet zesty Italian dressing mix",
+"3 tbsp roasted red peppers, diced",
+"2 tbsp pickled hot peppers, diced",
+"25 thin slices salami",
+"12 slices pepperoni",
+"25 thin slices ham",
+"3-4 large tortillas"
+],
+"steps": [
+"Stir cream cheese, dressing mix and peppers together.",
+"Spread over the tortillas.",
+"Layer ham, leaving a border, then salami and pepperoni.",
+"Roll tightly, wrap in plastic and chill 1 hour.",
+"Slice into 1-2 inch pieces."
+],
+"links": [
+{
+"url": "https://aldentediva.com/2025/06/08/italian-summer-sammies/",
+"kind": "web",
+"site": "aldentediva.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "quinoa-black-bean-burgers",
+"title": "Quinoa Black Bean Burgers",
+"cat": "Sides",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.allrecipes.com/recipe/220661/quinoa-black-bean-burgers/",
+"kind": "web",
+"site": "allrecipes.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "shrimp-oreganata",
+"title": "Shrimp Oreganata",
+"cat": "Seafood",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://www.allrecipes.com/shrimp-oreganata-recipe-7482882",
+"kind": "web",
+"site": "allrecipes.com"
+}
+],
+"note": "",
+"source": "link"
+},
+{
+"id": "pizza-dough",
+"title": "Pizza Dough",
+"cat": "Breads",
+"yield": "",
+"time": "",
+"ingredients": [],
+"steps": [],
+"links": [
+{
+"url": "https://m.youtube.com/watch?v=ObYx4ofdVCc",
+"kind": "video",
+"site": "YouTube"
+}
+],
+"note": "",
+"source": "video"
+},
+{
+"id": "salmon-sushi-bake",
+"title": "Salmon Sushi Bake",
+"cat": "Seafood",
+"yield": "2-3 servings",
+"time": "45 min",
+"ingredients": [
+"1 cup cooked jasmine rice",
+"1 lb skinless salmon, cut small",
+"2 nori sheets, cut small",
+"Furikake",
+"1 avocado, diced",
+"1 green onion, sliced",
+"Everything bagel seasoning",
+"Kewpie mayo",
+"Olive oil"
+],
+"steps": [
+"Preheat oven to 350°F.",
+"Spread rice in a square baking dish.",
+"Scatter nori over the rice, then the salmon.",
+"Sprinkle generously with furikake and drizzle with olive oil.",
+"Bake 20 minutes.",
+"Top with avocado, green onion, Kewpie mayo and everything seasoning. Scoop with nori."
+],
+"links": [
+{
+"url": "https://www.mingleseasoning.com/blogs/recipes/salmon-sushi-bake",
+"kind": "web",
+"site": "mingleseasoning.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "air-fryer-focaccia",
+"title": "Air Fryer Focaccia",
+"cat": "Breads",
+"yield": "Sheet pan or air fryer batch",
+"time": "30 min + rise",
+"ingredients": [
+"Rhodes frozen dinner rolls (36 for a sheet pan, 8-12 for an air fryer)",
+"1 cup cherry tomatoes, sliced",
+"2 tsp dried oregano",
+"Salt",
+"1 cup feta crumbles",
+"Olive oil"
+],
+"steps": [
+"Air fryer: set frozen rolls in a parchment-lined basket 1 inch apart.",
+"Let rise with the air fryer off 2-3 hours until doubled.",
+"Drizzle with olive oil and press dimples in with your fingers.",
+"Top with tomatoes, oregano, salt and feta.",
+"Air fry at 400°F 12-14 minutes until golden.",
+"Oven version: rise rolls on a 13x18 pan 4-6 hours, top, and bake at 350°F 23-25 minutes."
+],
+"links": [
+{
+"url": "https://www.fooddolls.com/easy-focaccia-recipe-with-tomatoes/",
+"kind": "web",
+"site": "fooddolls.com"
+}
+],
+"note": "",
+"source": "web"
+},
+{
+"id": "napa-cabbage-pork-dumpling-rolls",
+"title": "Napa Cabbage Pork Dumpling Rolls",
+"cat": "Beef & Pork",
+"yield": "Serves 3 (6 rolls each)",
+"time": "About 30 min",
+"ingredients": [
+"1 whole Napa cabbage",
+"500 g (about 1 lb) lean ground pork",
+"1 medium carrot, grated",
+"1 cup mushrooms, finely chopped",
+"1 tbsp sesame oil",
+"15 g green onions, finely chopped",
+"1 egg",
+"4 tbsp kecap manis (2 for the mix, 2 for serving)",
+"4 tbsp soy sauce (2 for the mix, 2 for serving)",
+"5 g sesame seeds"
+],
+"steps": [
+"Peel off each cabbage leaf and blanch in boiling salted water 3-5 minutes until translucent; drain on paper towels.",
+"In a large nonstick pan, cook the pork, green onions, carrot, mushroom, 2 tbsp kecap manis and 2 tbsp soy sauce.",
+"Once the pork is cooked (about 10 minutes), take it off the heat and stir in the egg to make it sticky.",
+"Lay out each leaf and fill with about 1.5 tbsp of filling, then roll up.",
+"Brown each roll in a nonstick pan over high heat.",
+"Serve with kecap manis, soy sauce, sesame seeds and green onions mixed together."
+],
+"links": [],
+"note": "About 335 calories and 38 g protein per serving. Recipe credit: @primeaux.clothing.",
+"source": "notes"
+}
+]
